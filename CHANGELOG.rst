@@ -14,6 +14,8 @@ Change Log
 Unreleased
 ~~~~~~~~~~
 
+* Dropped Django 4.2 support and Python 3.11 from test matrix; bumped djangorestframework, pyjwt, code-annotations to 3.0.0, edx-lint to 6.0.0
+
 [v7.3.0] - 2025-08-28
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
